@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModuleSiteMap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SiteMapUniqueName>admin_VideohubAdmin</SiteMapUniqueName>
+  <EnableCollapsibleGroups>False</EnableCollapsibleGroups>
+  <ShowHome>True</ShowHome>
+  <ShowPinned>True</ShowPinned>
+  <ShowRecents>True</ShowRecents>
+  <SiteMap IntroducedVersion="7.0.0.0">
+    <Area Id="area_2d0e62a2" ResourceId="SitemapDesigner.NewTitle" DescriptionResourceId="SitemapDesigner.NewTitle" ShowGroups="true" IntroducedVersion="7.0.0.0">
+      <Titles>
+        <Title LCID="1033" Title="Area1" />
+      </Titles>
+      <Group Id="group_d28e4285" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1033" Title="Video app" />
+        </Titles>
+        <SubArea Id="subarea_cb66b429" VectorIcon="/WebResources/admin_contenticon" Icon="/WebResources/admin_contenticon" Entity="admin_communityhubcontent" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1033" Title="Content" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_ae32694d" VectorIcon="/WebResources/admin_commenticon" Icon="/WebResources/admin_commenticon" Entity="admin_communityhubcomment" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1033" Title="Comments" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_192bf223" VectorIcon="/WebResources/admin_playlist1icon" Icon="/WebResources/admin_playlist1icon" Entity="admin_playlist" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA" />
+        <SubArea Id="subarea_134d88bc" VectorIcon="/WebResources/admin_playlist2icon" Icon="/WebResources/admin_playlist2icon" Entity="admin_playlistitem" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA" />
+      </Group>
+      <Group Id="group_b06c1335" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1033" Title="Training in a day" />
+        </Titles>
+        <SubArea Id="subarea_8f5e695f" VectorIcon="/WebResources/admin_eventicon" Icon="/WebResources/admin_eventicon" Entity="admin_inadayevent" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1033" Title="Events" />
+          </Titles>
+        </SubArea>
+      </Group>
+      <Group Id="group_b49d082b" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1033" Title="Maker Assessment app" />
+        </Titles>
+        <SubArea Id="subarea_de40dffa" VectorIcon="/WebResources/admin_questionlisticon" Icon="/WebResources/admin_questionlisticon" Entity="admin_assessment" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1033" Title="Assessment Questions" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_7c52a246" VectorIcon="/WebResources/admin_questionlisticon" Icon="/WebResources/admin_questionlisticon" Entity="admin_makerassessmentcategory" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA" />
+      </Group>
+      <Group Id="group_b98ef4d3" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1033" Title="Template app" />
+        </Titles>
+        <SubArea Id="subarea_9baf094b" VectorIcon="/WebResources/admin_templateicon" Icon="/WebResources/admin_templateicon" Entity="admin_coetemplates" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1033" Title="Templates" />
+          </Titles>
+        </SubArea>
+      </Group>
+      <Group Id="group_7ed87228" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1033" Title="Feature administration" />
+        </Titles>
+      </Group>
+    </Area>
+  </SiteMap>
+  <LocalizedNames>
+    <LocalizedName description="Video hub - Admin" languagecode="1033" />
+  </LocalizedNames>
+</AppModuleSiteMap>
